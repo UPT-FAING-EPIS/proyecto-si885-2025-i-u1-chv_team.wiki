@@ -34,4 +34,5 @@ Este informe abarca el análisis de los perfiles profesionales de los egresados 
 - Almacenamiento en SQL Server  
 - Dashboard inicial en Power BI  
 
-![Roadmap](./descarga.png)
+![descarga](https://github.com/user-attachments/assets/c246b384-705b-4a1b-bd07-50699fadcb00)
+
